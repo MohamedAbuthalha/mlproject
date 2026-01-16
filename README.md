@@ -191,4 +191,9 @@ This README captures all the steps we followed, dependency resolutions, and work
 
 ---
 
+cd C:\Users\Admin\Documents\Doctor-recommendation-system\HospitalManagement
+venv\Scripts\activate
+python manage.py runserver
+
+
 
